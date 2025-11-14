@@ -1,0 +1,124 @@
+#games-section {
+  background-color: #272b30;
+}
+#game-detail {
+  background-color: #272b30;
+  backdrop-filter: blur(4px);
+}
+.spinner {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.loader {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: inline-block;
+  border-top: 4px solid #fff;
+  border-right: 4px solid transparent;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+.loader::after {
+  content: "";
+  box-sizing: border-box;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border-left: 4px solid #ff3d00;
+  border-bottom: 4px solid transparent;
+  animation: rotation 0.5s linear infinite reverse;
+}
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+header {
+  background-image: url(../images/wraper.png);
+  height: 30vh;
+  background-size: cover;
+  background-position: center;
+}
+nav {
+  margin-top: -25px;
+}
+
+.nav-bg {
+  background-color: #3a497b;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgb(0 0 0 / 0.7);
+}
+
+.links a.active {
+  color: #00bcd4;
+  font-weight: bold;
+}
+
+nav img {
+  max-width: 40px;
+}
+nav h5 {
+  font-family: "Nerko One", cursive;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #fff;
+}
+
+.links ul a {
+  color: #fff;
+  font-family: "Comfortaa", sans-serif;
+  font-size: 12.25px;
+  font: 400;
+}
+
+.links ul a:hover {
+  color: #09c;
+  transition: color 0.5s;
+}
+
+.cards img {
+  width: 90%;
+}
+
+.card {
+  filter: grayscale(0.7);
+  transition: transform 0.5s, filter 0.5s 0.1s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  filter: grayscale(0);
+}
+
+.badge-color {
+  background-color: #32383e;
+}
+
+#game-detail h1,
+#game-detail h3 {
+  font-family: "Nerko One", cursive;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+#game-detail p {
+  font-family: "Comfortaa", sans-serif;
+}
+.btn-outline-warning {
+  color: #fff;
+  font-family: "Comfortaa", sans-serif;
+}
+
+.btn-outline-warning:hover {
+  color: #fff;
+}
+
+

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Games</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Nerko+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <section id="games-section">
+      <!-- spinner -->
+      <div
+        class="spinner vh-100 d-flex justify-content-center align-items-center d-none"
+      >
+        <span class="loader"></span>
+      </div>
+
+      <header></header>
+
+      <!-- nav-bar -->
+
+      <nav
+        class="position-sticky top-0 z-3 navbar navbar-expand-lg col-md-9 nav-bg d-flex justify-content-between mx-auto"
+      >
+        <div class="d-flex align-items-center mx-2">
+          <img src="./images/logo-sm.png" alt="logo photo" class="" />
+          <h5 class="text-uppercase">game reviews</h5>
+        </div>
+
+        <!-- Hamburger button -->
+        <button
+          class="navbar-toggler me-3"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="links mt-2 collapse navbar-collapse" id="navbarNav">
+          <ul class="text-uppercase navbar-nav ms-auto">
+            <a class="text-decoration-none me-2 active mb-3 ps-4" href=""
+              >mmorpg</a
+            >
+            <a class="text-decoration-none me-2 mb-3 ps-4" href="">shooter</a>
+            <a class="text-decoration-none me-2 mb-3 ps-4" href="">sailing</a>
+            <a class="text-decoration-none me-2 mb-3 ps-4" href=""
+              >permadeath</a
+            >
+            <a class="text-decoration-none me-2 mb-3 ps-4" href="">superhero</a>
+            <a class="text-decoration-none me-2 mb-3 ps-4" href="">pixel</a>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- cards -->
+      <div class="container mt-5 cards">
+        <div
+          class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4"
+          id="gamesContainer"
+        ></div>
+      </div>
+    </section>
+
+    <section id="game-detail" class="vh-100 d-none">
+      <div class="container overflow-auto">
+        <div class="mt-3 d-flex justify-content-between align-items-center">
+          <h1 class="text-white">Details Game</h1>
+          <button
+            type="button"
+            class="btn-close btn-close-white"
+            aria-label="Close"
+            id="close-detail"
+          ></button>
+        </div>
+
+        <div class="row g-4 mt-3">
+          <div class="col-md-4">
+            <img src="" alt="game photo" id="detail-img" />
+          </div>
+          <div class="col-md-8">
+            <div class="content text-white">
+              <h3 id="detail-title"></h3>
+              <p id="detail-category"></p>
+              <p id="detail-platform"></p>
+              <p id="detail-status"></p>
+              <p id="detail-description"></p>
+              <button
+                type="button"
+                class="btn btn-outline-warning"
+                id="showGame"
+              >
+                Show Game
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
